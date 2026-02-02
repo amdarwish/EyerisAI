@@ -100,7 +100,7 @@ export default function UseCaseSelector({ selectedUseCase, onSelect, mode = 'dem
   // Filter use cases based on mode
   const availableUseCases = mode === 'live'
     ? useCases.filter(useCase => useCase.id === 'restricted-area')
-    : useCases.filter(useCase => useCase.id !== 'restricted-area');
+    : useCases.filter(useCase => useCase.id === 'bottles' || useCase.id === 'tube');
 
   return (
     <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-lg">
